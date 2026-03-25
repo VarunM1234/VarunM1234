@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hi, I'm Varun Maheshwary
 
-<!--
-**VarunM1234/VarunM1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 BTech Computer Science Student
+💻 Passionate about Software Development, AI & Automation
+🌱 Currently learning: Java, Web Development, Data Structures
+🎯 Goal: Become a Software Engineer & build impactful tech solutions
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+* 💻 Java
+* 🌐 HTML, CSS
+* ⚙️ Git & GitHub
+* 🧠 Problem Solving & Algorithms (Beginner → Growing)
+
+---
+
+## 🚀 Projects
+
+🔹 AI Fraud Detection App (Concept + Building Phase)
+
+* Smart scam detection system inspired by real-world apps
+* Focus on AI-based risk analysis & user safety
+
+🔹 Automation Coding Assistant
+
+* System to automate coding workflow using AI
+* Reduces manual effort & improves efficiency
+
+🔹 Portfolio Website
+
+* Built using HTML & CSS
+* Clean UI & responsive design
+
+---
+
+## 📈 What I'm Doing
+
+* Practicing coding daily
+* Building real-world projects
+* Learning AI & automation tools
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/varun-maheshwary-b3ab78374
+
+---
+
+⭐ “Consistency beats talent when talent doesn’t work hard.”
